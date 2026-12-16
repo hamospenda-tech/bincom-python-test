@@ -6,12 +6,12 @@ By Hemenseter Joshua Amos-Penda
  I used Python 3 and PostgreSQL, python -m pip install psycopg2-binary, and created a database called `bincom`.
 
 ## Files
-colours.py: Q1-5, mean, most worn, median, variance, probability of red
-save_db.py: Q6, saves colours and frequencies to PostgreSQL
-search.py: Q7, recursive search (prints the position, or -1 if not found)
-binary.py: Q8, random 4-digit binary number converted to base 10
-fibonacci.py: Q9, sum of the first 50 Fibonacci numbers, starting from 0
-ones.py: outputs 1 for every three 1s in a row
+- colours.py: Q1-5, mean, most worn, median, variance, probability of red
+- save_db.py: Q6, saves colours and frequencies to PostgreSQL
+- search.py: Q7, recursive search (prints the position, or -1 if not found)
+- binary.py: Q8, random 4-digit binary number converted to base 10
+- fibonacci.py: Q9, sum of the first 50 Fibonacci numbers, starting from 0
+- ones.py: outputs 1 for every three 1s in a row
 
 Run any file with `python filename.py`.
 
