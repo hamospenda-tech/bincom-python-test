@@ -9,7 +9,7 @@ cells = re.findall(r"<td[^>]*>(.*?)</td>", html, re.S | re.I)
 rows = cells[1::2]  # the colours, not the days
 
 # Colours are counted exactly as they appear on the page,
-# so due to BLEW and ARSH(assumed typos), they are treated as separate colours.
+# BLEW and ARSH are treated as separate colours.
 colours = []
 for row in rows:
     for item in row.split(","):
